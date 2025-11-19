@@ -1,16 +1,22 @@
 import React from "react";
+import purpleelipse from "./assets/purpleelipse.svg";
+import blueelipse from "./assets/blueelipse.svg";
+import arrowIcon from "./assets/arrow.svg";
+import googleplay from "./assets/googleplay.png";
+import appstore from "./assets/appstore.png";
+import export2 from "./assets/export2.png";
 
 const CommunitySection = () => {
   return (
     <section className="bg-white fade-on-scroll">
       <img
-        src="/src/assets/purpleelipse.svg"
+        src={purpleelipse}
         className="z-0 absolute mx-auto right-0"
         alt=""
         srcSet=""
       />
       <img
-        src="/src/assets/blueelipse.svg"
+        src={blueelipse}
         className="z-0 absolute left-0 mt-26"
         alt=""
         srcSet=""
@@ -22,7 +28,7 @@ const CommunitySection = () => {
             <span className="relative text-blue-600">
               Diverse Communities
               <img
-                src="/src/assets/arrow.svg"
+                src={arrowIcon}
                 alt="underline"
                 className="absolute left-0 right-0 mx-96 -bottom-2 sm:-bottom-3"
               />
@@ -39,7 +45,7 @@ const CommunitySection = () => {
             className="inline-flex items-center bg-black text-white px-4 py-2 rounded-lg border border-white/10 hover:opacity-80 transition-opacity w-fit mx-auto sm:mx-0"
           >
             <img
-              src="/src/assets/googleplay.png"
+              src={googleplay}
               alt="Get it on Google Play"
               className="h-9 sm:h-10"
             />
@@ -50,14 +56,14 @@ const CommunitySection = () => {
             className="inline-flex items-center bg-black text-white px-4 py-2 rounded-lg border border-white/10 hover:opacity-80 transition-opacity w-fit mx-auto sm:mx-0"
           >
             <img
-              src="/src/assets/appstore.png"
+              src={appstore}
               alt="Download on the App Store"
               className="h-9 sm:h-10"
             />
           </a>
         </div>
         <div className="relative flex justify-center items-end h-[500px] sm:h-[600px] md:h-[400px] overflow-hidden">
-          <img src="/src/assets/export2.png" alt="" srcSet="" />
+          <img src={export2} alt="" srcSet="" />
         </div>
       </div>
     </section>

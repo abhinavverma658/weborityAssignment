@@ -1,12 +1,16 @@
 import React from "react";
 import { Star } from "lucide-react";
+import alisha from "./assets/alisha.jpg";
+import curtis from "./assets/curtis.jpg";
+import lucas from "./assets/lucas.jpg";
+import quoteIcon from "./assets/quote.svg";
 
 const TestimonialsSection = () => {
   const testimonials = [
     {
       name: "Alisha Micheal",
       role: "Graphic Designer",
-      image: "/src/assets/alisha.jpg",
+      image: alisha,
       quote:
         "You made it so simple. My new site is so much faster and easier to work with than my old site.",
       rating: 5,
@@ -14,7 +18,7 @@ const TestimonialsSection = () => {
     {
       name: "Curtis Rhodes",
       role: "Digital Marketer",
-      image: "/src/assets/curtis.jpg",
+      image: curtis,
       quote:
         "Simply the best. Better than all the rest. I'd recommend this product to beginners and advanced users.",
       rating: 5,
@@ -22,7 +26,7 @@ const TestimonialsSection = () => {
     {
       name: "Lucas Mann",
       role: "student",
-      image: "/src/assets/lucas.jpg",
+      image: lucas,
       quote:
         "Must have book for all, who want to be Product Designer or Interaction Designer.",
       rating: 5,
@@ -73,7 +77,7 @@ const TestimonialsSection = () => {
               </div>
 
               <div className="text-gray-300 text-6xl items-s leading-none mb-4">
-                <img src="/src/assets/quote.svg" className="mb-2" />
+                <img src={quoteIcon} className="mb-2" />
                 <p className="text-gray-500 italic  font-normal leading-relaxed text-base">
                   "{testimonial.quote}"
                 </p>

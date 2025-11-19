@@ -1,5 +1,8 @@
 import React from "react";
 import { BookOpen, FileText } from "lucide-react";
+import setting from "./assets/setting.svg";
+import zImg from "./assets/z.svg";
+import kImg from "./assets/k.svg";
 
 export default function CUETSection() {
   return (
@@ -40,11 +43,7 @@ export default function CUETSection() {
                       >
                         YOUR CUET SUBJECTS
                         <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center">
-                          <img
-                            src="/src/assets/setting.svg"
-                            className="w-6 h-6"
-                            alt=""
-                          />
+                          <img src={setting} className="w-6 h-6" alt="" />
                         </div>
                       </div>
                     </div>
@@ -207,7 +206,7 @@ export default function CUETSection() {
           </h1>
         </div>
         <div className="flex justify-center items-center">
-          <img src="/src/assets/z.svg" alt="" />
+          <img src={zImg} alt="" />
         </div>
       </div>
     </div>
@@ -220,7 +219,7 @@ function Card({ title, chapters, percent, bgFrom, bgTo }) {
       className={`bg-gradient-to-br ${bgFrom} ${bgTo} rounded-2xl p-4 text-white shadow-md relative overflow-hidden`}
     >
       <div className="absolute top-2 right-2 rounded-full flex items-center justify-center">
-        <img src="/src/assets/k.svg" className="w-4 h-4" alt="" />
+        <img src={kImg} className="w-4 h-4" alt="" />
       </div>
       <div className="font-bold text-lg mb-1">{title}</div>
       <div className="text-sm mb-1">{chapters}</div>

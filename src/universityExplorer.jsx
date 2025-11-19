@@ -1,5 +1,6 @@
 import React from "react";
 import { Search, Home, Calendar, Users } from "lucide-react";
+import export1 from "./assets/export1.png";
 
 const UniversityExplorer = () => {
   const features = [
@@ -70,7 +71,7 @@ const UniversityExplorer = () => {
             </div>
           </div>
           <div className="relative flex justify-center items-center">
-            <img src="/src/assets/export1.png" alt="" srcset="" />
+            <img src={export1} alt="" srcset="" />
           </div>
         </div>
       </div>

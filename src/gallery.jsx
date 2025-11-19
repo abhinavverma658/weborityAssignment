@@ -1,37 +1,35 @@
 import React from "react";
 import DottedMap from "dotted-map";
+import gallery1 from "./assets/gallery1.png";
+import gallery2 from "./assets/gallery2.jpg";
+import gallery3 from "./assets/gallery3.jpg";
+import gallery4 from "./assets/gallery4.jpg";
+import gallery5 from "./assets/gallery5.jpg";
+import dottedMap from "./assets/dotted-map.png";
 
 function Gallery() {
   return (
     <section className="w-full h-[600px] flex justify-center items-center fade-on-scroll">
       <div className="w-1/2 h-full">
         <img
-          src="/src/assets/gallery1.png"
+          src={gallery1}
           className="w-full h-full object-cover pr-3"
           alt=""
           srcSet=""
         />
         <div className=" flex justify-center items-center gap-3 mt-3">
           <div className="w-[70%] h-60">
-            <img
-              src="/src/assets/gallery2.jpg"
-              className="w-full h-full object-cover"
-              alt=""
-            />
+            <img src={gallery2} className="w-full h-full object-cover" alt="" />
           </div>
           <div className="w-[30%] h-60 pr-3">
-            <img
-              src="/src/assets/gallery3.jpg"
-              className="w-full h-full object-cover"
-              alt=""
-            />
+            <img src={gallery3} className="w-full h-full object-cover" alt="" />
           </div>
         </div>
       </div>
       <div className="w-1/2  h-full items-center justify-center relative">
         <div className="relative w-full h-full bg-[#181C32]">
           <img
-            src="/src/assets/dotted-map.png"
+            src={dottedMap}
             className="w-full h-full absolute z-0 object-cover"
             alt="dotted map"
           />
@@ -91,18 +89,10 @@ function Gallery() {
         </div>
         <div className=" flex justify-center items-center gap-3 mt-3">
           <div className="w-[70%] h-60">
-            <img
-              src="/src/assets/gallery4.jpg"
-              className="w-full h-full object-cover"
-              alt=""
-            />
+            <img src={gallery4} className="w-full h-full object-cover" alt="" />
           </div>
           <div className="w-[30%] h-60">
-            <img
-              src="/src/assets/gallery5.jpg"
-              className="w-full h-full object-cover"
-              alt=""
-            />
+            <img src={gallery5} className="w-full h-full object-cover" alt="" />
           </div>
         </div>
       </div>
