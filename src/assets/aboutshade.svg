@@ -1,0 +1,58 @@
+<svg width="322" height="322" viewBox="0 0 322 322" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_42_2400)">
+<g clip-path="url(#clip1_42_2400)">
+<g clip-path="url(#clip2_42_2400)">
+<g opacity="0.4" filter="url(#filter0_f_42_2400)">
+<path d="M196.478 99.722L248.081 73.9199L222.28 125.523L125.525 222.278L73.9227 248.079L99.7239 196.477L196.478 99.722Z" fill="url(#paint0_linear_42_2400)"/>
+</g>
+<g opacity="0.3" filter="url(#filter1_f_42_2400)">
+<path d="M91.3333 153.259L68.1118 114.557L106.814 137.778L184.218 215.182L207.439 253.884L168.738 230.662L91.3333 153.259Z" fill="url(#paint1_linear_42_2400)"/>
+</g>
+<g opacity="0.3" filter="url(#filter2_f_42_2400)">
+<path d="M230.665 168.74L253.885 207.442L215.184 184.221L137.78 106.817L114.559 68.1151L153.26 91.3366L230.665 168.74Z" fill="url(#paint2_linear_42_2400)"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_42_2400" x="0.740906" y="0.738098" width="320.522" height="320.523" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="36.5909" result="effect1_foregroundBlur_42_2400"/>
+</filter>
+<filter id="filter1_f_42_2400" x="16.8845" y="63.3295" width="241.782" height="241.782" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="25.6136" result="effect1_foregroundBlur_42_2400"/>
+</filter>
+<filter id="filter2_f_42_2400" x="63.3319" y="16.8878" width="241.781" height="241.782" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="25.6136" result="effect1_foregroundBlur_42_2400"/>
+</filter>
+<linearGradient id="paint0_linear_42_2400" x1="99.7239" y1="196.477" x2="212.896" y2="112.827" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6943FF"/>
+<stop offset="0.5" stop-color="#5FA8FF"/>
+<stop offset="1" stop-color="#6FE5FF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_42_2400" x1="168.738" y1="230.663" x2="106.814" y2="137.778" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6943FF"/>
+<stop offset="0.5" stop-color="#5FA8FF"/>
+<stop offset="1" stop-color="#6FE5FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_42_2400" x1="153.26" y1="91.3366" x2="215.184" y2="184.221" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6943FF"/>
+<stop offset="0.5" stop-color="#5FA8FF"/>
+<stop offset="1" stop-color="#6FE5FF"/>
+</linearGradient>
+<clipPath id="clip0_42_2400">
+<rect width="322" height="322" fill="white"/>
+</clipPath>
+<clipPath id="clip1_42_2400">
+<rect width="322" height="322" fill="white"/>
+</clipPath>
+<clipPath id="clip2_42_2400">
+<rect width="322" height="322" fill="white"/>
+</clipPath>
+</defs>
+</svg>
